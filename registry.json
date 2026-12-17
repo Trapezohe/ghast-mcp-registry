@@ -587,6 +587,41 @@
       "detectionHints": [
         "@modelcontextprotocol/server-slack"
       ]
+    },
+    {
+      "id": "health-vietnam",
+      "name": "Health Vietnam",
+      "description": {
+        "en": "Zero-auth read-only medical research and clinical calculator MCP server (6 tools) covering 41 WHO/Asia-Pacific health calculators and evidence-based medical, nutrition, and lab guides across 8 live languages (15-language directory).",
+        "zh-CN": "免认证只读医学检索与临床计算 MCP 服务器（提供 6 个工具），涵盖 41 项 WHO 与亚太人群健康计算器及 8 种在线语言（15 语目录）的医学、营养与检验参考指南。"
+      },
+      "author": "Health Vietnam",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "license": "CC-BY-4.0",
+      "category": "search",
+      "tags": [
+        "healthcare",
+        "clinical-calculators",
+        "medical-research",
+        "multilingual",
+        "remote"
+      ],
+      "installations": [
+        {
+          "name": "http",
+          "description": {
+            "en": "Connect directly via Streamable HTTP without any API key or local runtime.",
+            "zh-CN": "通过 Streamable HTTP 直接连接，无需 API Key 或本地安装。"
+          },
+          "config": {
+            "url": "https://healthvietnam.com/mcp",
+            "transport": "http"
+          },
+          "transports": [
+            "http"
+          ]
+        }
+      ]
     }
   ]
 }
